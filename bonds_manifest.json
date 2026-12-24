@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23",
-  "count": 99,
+  "lastUpdated": "2026-12-24",
+  "count": 94,
   "schema": {
     "path": "bonds/opportunities.json",
     "encoding": "plain JSON, one combined file (fetch once client-side)",
