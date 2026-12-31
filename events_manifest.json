@@ -139,6 +139,7 @@
     "DEEPAKNTR",
     "DELHIVERY",
     "DEVYANI",
+    "DHOOTTRANS",
     "DIVISLAB",
     "DIXON",
     "DLF",
@@ -202,7 +203,6 @@
     "HDFCAMC",
     "HDFCBANK",
     "HDFCLIFE",
-    "HEGAM",
     "HEROMOTOCO",
     "HEXT",
     "HFCL",
@@ -503,7 +503,7 @@
     "ZYDUSWELL"
   ],
   "count": 500,
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "schema": {
     "path": "stock/events/events.json",
     "encoding": "plain JSON, one combined file for every symbol (fetch once client-side, look up by symbol)",
