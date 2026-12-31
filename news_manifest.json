@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T05:05:16Z",
-  "count": 481,
+  "lastUpdated": "2026-12-31T06:05:17Z",
+  "count": 492,
   "schema": {
     "path": "stock/news/news.json",
     "encoding": "plain JSON, one combined file for every source (fetch once client-side, filter by holding symbol)",
